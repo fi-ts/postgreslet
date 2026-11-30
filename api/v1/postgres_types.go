@@ -93,6 +93,7 @@ const (
 	defaultSelectorDisableValue                     = "selector-disabled"
 	defaultPostgresParamValuePasswordEncryption     = "scram-sha-256" //nolint
 	defaultPostgresParamValueLogMinErrorStatement   = "WARNING"
+	defaultPostgresParamValueLogReplicationCommands = "on"
 	defaultPostgresParamValueLogErrorVerbosity      = "VERBOSE"
 	defaultPostgresParamValueLogLinePrefix          = "%m [%p]: [%l-1] db=%d,user=%u,app=%a,client=%h "
 
@@ -1035,6 +1036,7 @@ func setDefaultPostgresParams(parameters map[string]string, version string) {
 	parameters["log_file_mode"] = defaultPostgresParamValueLogFileMode
 	parameters["log_line_prefix"] = defaultPostgresParamValueLogLinePrefix
 	parameters["log_min_error_statement"] = defaultPostgresParamValueLogMinErrorStatement
+	parameters["log_replication_commands"] = defaultPostgresParamValueLogReplicationCommands
 	parameters["password_encryption"] = defaultPostgresParamValuePasswordEncryption
 	parameters["pg_stat_statements.max"] = defaultPostgresParamValuePGStatStatementsMax
 	parameters["ssl_ciphers"] = defaultPostgresParamValueSSLCiphers
