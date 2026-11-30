@@ -1025,7 +1025,7 @@ func enableAuditLogs(parameters map[string]string) {
 	parameters["pgaudit.log"] = "ddl,role"
 	parameters["pgaudit.log_relation"] = "on"
 	parameters["pgaudit.log_parameter"] = "on"
-	parameters["log_statement"] = "none"
+	parameters["log_statement"] = "ddl"
 }
 
 // setDefaultPostgresParams configures default keepalive values
